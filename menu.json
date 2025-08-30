@@ -1,0 +1,39 @@
+{
+  "fast_food": [
+    { "id": 1, "name": "Burger", "price": 120, "description": "Juicy grilled chicken patty with fresh lettuce and cheese.", "image": "https://example.com/images/burger.jpg" },
+    { "id": 2, "name": "Pizza", "price": 250, "description": "Cheesy loaded pizza with tomato sauce and toppings.", "image": "https://example.com/images/pizza.jpg" },
+    { "id": 3, "name": "Momos", "price": 80, "description": "Steamed dumplings filled with spiced chicken and veggies.", "image": "https://example.com/images/momos.jpg" },
+    { "id": 4, "name": "Tacos", "price": 120, "description": "Crispy tortilla shells stuffed with chicken and salsa.", "image": "https://example.com/images/tacos.jpg" },
+    { "id": 5, "name": "Fried Chicken", "price": 199, "description": "Crispy fried chicken with secret spices.", "image": "https://example.com/images/fried-chicken.jpg" },
+    { "id": 6, "name": "Chicken Wrap", "price": 129, "description": "Grilled chicken wrapped in soft tortilla bread.", "image": "https://example.com/images/chicken-wrap.jpg" },
+    { "id": 7, "name": "Club Sandwich", "price": 160, "description": "Layered sandwich with veggies, cheese, and mayo.", "image": "https://example.com/images/club-sandwich.jpg" },
+    { "id": 8, "name": "Shawarma Roll", "price": 150, "description": "Middle Eastern wrap with spiced grilled chicken.", "image": "https://example.com/images/shawarma.jpg" }
+  ],
+  "main_course": [
+    { "id": 9, "name": "Noodles", "price": 159, "description": "Stir-fried noodles with vegetables and soy sauce.", "image": "https://example.com/images/noodles.jpg" },
+    { "id": 10, "name": "Fried Rice", "price": 190, "description": "Chinese-style fried rice with eggs and vegetables.", "image": "https://example.com/images/fried-rice.jpg" },
+    { "id": 11, "name": "Paneer Butter Masala", "price": 220, "description": "Paneer cubes in rich creamy tomato gravy.", "image": "https://example.com/images/paneer-butter-masala.jpg" },
+    { "id": 12, "name": "Chicken Biryani", "price": 280, "description": "Aromatic basmati rice cooked with spiced chicken.", "image": "https://example.com/images/chicken-biryani.jpg" },
+    { "id": 13, "name": "Veg Biryani", "price": 200, "description": "Fragrant rice with mixed vegetables and spices.", "image": "https://example.com/images/veg-biryani.jpg" },
+    { "id": 14, "name": "Pasta Alfredo", "price": 210, "description": "Creamy white sauce pasta with herbs and cheese.", "image": "https://example.com/images/pasta-alfredo.jpg" }
+  ],
+  "starters": [
+    { "id": 15, "name": "Spring Rolls", "price": 120, "description": "Crispy fried rolls stuffed with veggies.", "image": "https://example.com/images/spring-rolls.jpg" },
+    { "id": 16, "name": "French Fries", "price": 99, "description": "Golden fried potato fries with ketchup.", "image": "https://example.com/images/french-fries.jpg" },
+    { "id": 17, "name": "Chicken Tikka", "price": 230, "description": "Grilled chicken chunks marinated in Indian spices.", "image": "https://example.com/images/chicken-tikka.jpg" }
+  ],
+  "south_indian": [
+    { "id": 18, "name": "Masala Dosa", "price": 110, "description": "Crispy dosa stuffed with spiced potato filling.", "image": "https://example.com/images/masala-dosa.jpg" },
+    { "id": 19, "name": "Idli Sambar", "price": 90, "description": "Steamed rice cakes served with hot sambar.", "image": "https://example.com/images/idli-sambar.jpg" }
+  ],
+  "desserts": [
+    { "id": 20, "name": "Kunafa", "price": 149, "description": "Traditional Middle Eastern sweet with cheese and syrup.", "image": "https://example.com/images/kunafa.jpg" },
+    { "id": 21, "name": "Chocolate Cake", "price": 170, "description": "Moist chocolate sponge cake topped with frosting.", "image": "https://example.com/images/chocolate-cake.jpg" },
+    { "id": 22, "name": "Ice Cream Sundae", "price": 130, "description": "Vanilla ice cream with chocolate syrup and nuts.", "image": "https://example.com/images/ice-cream-sundae.jpg" }
+  ],
+  "beverages": [
+    { "id": 23, "name": "Cold Coffee", "price": 80, "description": "Iced coffee blended with milk and sugar.", "image": "https://example.com/images/cold-coffee.jpg" },
+    { "id": 24, "name": "Pista Shake", "price": 140, "description": "Refreshing pistachio milkshake topped with dry fruits.", "image": "https://example.com/images/pista-shake.jpg" },
+    { "id": 25, "name": "Falooda", "price": 150, "description": "Sweet dessert drink with vermicelli, jelly, and ice cream.", "image": "https://example.com/images/falooda.jpg" }
+  ]
+}
